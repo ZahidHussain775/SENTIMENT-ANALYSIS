@@ -1,0 +1,12 @@
+Model: Logistic Regression
+Accuracy: 0.8996
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    negative       0.91      0.89      0.90      4961
+    positive       0.89      0.91      0.90      5039
+
+    accuracy                           0.90     10000
+   macro avg       0.90      0.90      0.90     10000
+weighted avg       0.90      0.90      0.90     10000
